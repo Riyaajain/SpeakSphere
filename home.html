@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - SpeakSphere</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Speak<span>Sphere</span></div>
+        <div class="controls">
+            <button id="refreshBtn" class="btn">🔄 Refresh</button>
+            <button id="statsBtn" class="btn">📊 Statistics</button>
+            <a href="login.html" class="btn">🏠 Home</a>
+        </div>
+    </header>
+    
+    <main>
+        <div class="title-section">
+            <h1>All Complaints (Anonymous)</h1>
+            <p>Real-time grievance tracking and analysis</p>
+        </div>
+        
+        <div id="feed"></div>
+    </main>
+    
+    <!-- Statistics Modal -->
+    <div id="statsModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Platform Statistics</h2>
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <h3>Total Complaints</h3>
+                    <p id="totalComplaints">0</p>
+                </div>
+                <div class="stat-box">
+                    <h3>By Department</h3>
+                    <div id="byDept"></div>
+                </div>
+                <div class="stat-box">
+                    <h3>By Sentiment</h3>
+                    <div id="bySentiment"></div>
+                </div>
+                <div class="stat-box">
+                    <h3>By Status</h3>
+                    <div id="byStatus"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="home.js"></script>
+</body>
+</html>

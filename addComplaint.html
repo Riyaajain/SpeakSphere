@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Complaint - SpeakSphere</title>
+    <link rel="stylesheet" href="addComplaint.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">Speak<span>Sphere</span></div>
+            <a href="index.html" class="back-btn">← Back</a>
+        </header>
+        
+        <main>
+            <section class="form-section">
+                <h2>Submit Your Complaint</h2>
+                <p>Help us improve by sharing your feedback. All submissions are anonymous.</p>
+                
+                <form id="complaintForm">
+                    <div class="form-group">
+                        <label for="complaint">Your Complaint *</label>
+                        <textarea id="complaint" name="complaint" 
+                                  placeholder="Describe your issue in detail..."
+                                  minlength="10" required></textarea>
+                        <small id="charCount">0/500 characters</small>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="category">Category *</label>
+                        <select id="category" name="category" required>
+                            <option value="">Select Category</option>
+                            <option value="facility">Facility & Infrastructure</option>
+                            <option value="academic">Academic</option>
+                            <option value="services">Student Services</option>
+                            <option value="it">IT & Technology</option>
+                            <option value="food">Food & Dining</option>
+                            <option value="transport">Transportation</option>
+                            <option value="health">Health & Wellness</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">🚀 Submit Complaint</button>
+                </form>
+                
+                <div id="message"></div>
+            </section>
+            
+            <section class="feed-section">
+                <h3>Recent Submissions (Anonymous)</h3>
+                <div id="complaintFeed"></div>
+            </section>
+        </main>
+    </div>
+    
+    <script src="addComplaint.js"></script>
+</body>
+</html>

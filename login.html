@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - SpeakSphere</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="container">
+        <div class="left-section">
+            <div class="logo">🎓 Speak<strong style="color:#00ff88">Sphere</strong></div>
+            <h1>Your Voice Matters!</h1>
+            <p class="tagline">Help us improve campus life by sharing your feedback anonymously.</p>
+            
+            <div class="info-box">
+                <h3>🔒 100% Anonymous</h3>
+                <p>No personal information is stored or displayed</p>
+            </div>
+            <div class="info-box">
+                <h3>🤖 AI-Powered</h3>
+                <p>Automatic sentiment analysis and smart routing</p>
+            </div>
+            <div class="info-box">
+                <h3>⚡ Real-Time</h3>
+                <p>Track all complaints and their status live</p>
+            </div>
+            
+            <div class="note">
+                <strong>💡 Note:</strong> SpeakSphere is a fully anonymous grievance system. 
+                Your feedback helps create positive change!
+            </div>
+        </div>
+        
+        <div class="right-section">
+            <div id="loginForm" class="form active">
+                <h2>Welcome Back</h2>
+                <form>
+                    <label>Email</label>
+                    <input type="email" placeholder="your@email.com" required>
+                    
+                    <label>Password</label>
+                    <input type="password" placeholder="••••••" required>
+                    
+                    <div class="options">
+                        <label><input type="checkbox"> Remember me</label>
+                        <a href="#">Forgot Password?</a>
+                    </div>
+                    
+                    <button type="submit">Login</button>
+                </form>
+                
+                <div class="switch-text">
+                    Don't have an account? <a href="#" id="showSignup">Sign up</a>
+                </div>
+            </div>
+            
+            <div id="signupForm" class="form">
+                <h2>Create Account</h2>
+                <form>
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Your Name" required>
+                    
+                    <label>Email</label>
+                    <input type="email" placeholder="your@email.com" required>
+                    
+                    <label>Password</label>
+                    <input type="password" placeholder="••••••" required>
+                    
+                    <label>Confirm Password</label>
+                    <input type="password" placeholder="••••••" required>
+                    
+                    <div class="checkbox">
+                        <input type="checkbox" required>
+                        <label>I agree to the <a href="#">Terms & Conditions</a></label>
+                    </div>
+                    
+                    <button type="submit">Sign Up</button>
+                </form>
+                
+                <div class="switch-text">
+                    Already have an account? <a href="#" id="showLogin">Login</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="login.js"></script>
+</body>
+</html>

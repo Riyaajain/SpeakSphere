@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpeakSphere - AI-Driven Grievance System</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .splash-container {
+            text-align: center;
+            color: white;
+            max-width: 600px;
+        }
+        
+        .logo {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        
+        .logo span {
+            color: #00ff88;
+        }
+        
+        h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        p {
+            font-size: 18px;
+            margin-bottom: 40px;
+            opacity: 0.95;
+            line-height: 1.6;
+        }
+        
+        .features {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .feature-item {
+            margin: 15px 0;
+            font-size: 16px;
+        }
+        
+        .btn-group {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        button {
+            padding: 14px 32px;
+            background: white;
+            color: #667eea;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+        
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 2px solid white;
+        }
+        
+        @media (max-width: 600px) {
+            .logo { font-size: 36px; }
+            h1 { font-size: 28px; }
+            p { font-size: 16px; }
+            button { width: 100%; }
+            .btn-group { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <div class="splash-container">
+        <div class="logo">Speak<span>Sphere</span></div>
+        <h1>AI-Driven Grievance Handling System</h1>
+        <p>Your voice matters. Report issues anonymously and help make our campus better.</p>
+        
+        <div class="features">
+            <div class="feature-item">🤖 <strong>AI-Powered:</strong> Automatic sentiment analysis & smart routing</div>
+            <div class="feature-item">🔒 <strong>Anonymous:</strong> 100% privacy - no personal info stored</div>
+            <div class="feature-item">⚡ <strong>Smart:</strong> Instant department assignment</div>
+            <div class="feature-item">📊 <strong>Transparent:</strong> Track all complaints in real-time</div>
+        </div>
+        
+        <div class="btn-group">
+            <button onclick="window.location.href='addComplaint.html'">📝 Submit Complaint</button>
+            <button class="btn-secondary" onclick="window.location.href='home.html'">👁️ View All</button>
+        </div>
+    </div>
+</body>
+</html>
